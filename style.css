@@ -1,0 +1,100 @@
+*{
+    margin:0px;
+    padding:0px;
+    position: relative;
+}
+h1{
+    font-size: 100px;;
+}
+body{
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    background-color: chocolate;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height:700px;
+    width:700px;
+    /* background-color: white; */
+    /* margin-left:30%;*/
+    margin-top:5%; 
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+    gap:10px;
+    
+    
+}
+.box{
+    color:white;
+    height: 200px;
+    width:200px;
+    font-size: 50px;
+    background-color: rgb(59, 11, 11);
+    border-radius: 10px;
+    border: none;
+    box-shadow: 1px 1px 10px black;
+}
+#reset{
+    padding:20px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    background: linear-gradient(red);
+    border:none;
+
+}
+.win{
+    position: absolute;
+    text-align: center;
+    top:40%;
+    left:10%;
+    transform:translate(-50,-50);
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+}
+.win .winner{
+    font-size:60px;
+    background-color: yellow;
+    border-radius: 2%;
+    padding:5px 5px;
+}
+.win .new{
+    padding:10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color:green;
+    border:none;
+    color: white;
+}
+.draw{
+    position: absolute;
+    text-align: center;
+    top:40%;
+    left:15%;
+    transform:translate(-50,-50);
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+}
+.draw .drawed{
+    font-size:60px;
+    background-color: yellow;
+    border-radius: 2%;
+    padding:5px 5px;
+}
+.draw .new{
+    padding:10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color:green;
+    border:none;
+    color: white;
+}
